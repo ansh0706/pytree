@@ -1,4 +1,3 @@
-```markdown
 # pytree
 
 Gerador de árvore de diretórios em Python que exibe a hierarquia de pastas colorida no terminal e permite exportar a estrutura como imagem.
@@ -43,7 +42,5 @@ python3 tree.py /caminho/da/pasta -d 3 -o arvore.png
 * `path` — Diretório alvo (padrão: `.`)
 * `-d, --depth` — Profundidade máxima de recursão
 * `-o, --output` — Salvar a saída como arquivo de imagem (ex: `arvore.png`)
-
-```
 
 ```

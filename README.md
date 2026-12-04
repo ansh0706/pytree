@@ -42,5 +42,3 @@ python3 tree.py /caminho/da/pasta -d 3 -o arvore.png
 * `path` — Diretório alvo (padrão: `.`)
 * `-d, --depth` — Profundidade máxima de recursão
 * `-o, --output` — Salvar a saída como arquivo de imagem (ex: `arvore.png`)
-
-```

@@ -33,7 +33,7 @@ python3 tree.py
 Especificar caminho, profundidade máxima e imagem de saída:
 
 ```bash
-python3 tree.py /caminho/da/pasta -d 3 -o arvore.png
+python3 tree.py /caminho/da/pasta -d 3 -o tree.png
 
 ```
 
